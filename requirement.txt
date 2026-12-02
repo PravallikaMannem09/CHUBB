@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 minimum balance:5000
+=======
+minimum balance:10000
+>>>>>>> feature-updated-balance
